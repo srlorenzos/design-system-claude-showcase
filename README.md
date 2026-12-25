@@ -24,11 +24,7 @@ Um **design system completo** (identidade visual, componentes, padrões de exper
 
 ## Onde foi usado
 
-O mesmo padrão sustenta várias aplicações internas, entre elas o [Hub de Consultoria](https://github.com/srlorenzos/hub-consultoria-showcase):
-
-| Dashboard | Quadro de projetos |
-| --- | --- |
-| ![Dashboard construído com o padrão](imagens/hub-dash.png) | ![Kanban construído com o padrão](imagens/hub-projetos.png) |
+O mesmo padrão sustenta aplicações internas que não são públicas. Uma delas pode ser vista em versão de demonstração, com dados fictícios, na página do [Projeto Atlas](https://portfolio.coube.shop/#/projeto/atlas).
 
 ## Resultados
 
@@ -42,4 +38,4 @@ Claude (skills) · HTML · CSS (design tokens) · JavaScript · Node.js · Micro
 
 ---
 
-Feito por **Eduardo Lorenzo** · [LinkedIn](https://linkedin.com/in/srlorenzos) · [Instagram](https://www.instagram.com/srlorenzos/) · [GitHub](https://github.com/srlorenzos)
+Feito por **Eduardo Lorenzo** · [Portfólio](https://portfolio.coube.shop) · [LinkedIn](https://www.linkedin.com/in/srlorenzo) · [GitHub](https://github.com/srlorenzos)
